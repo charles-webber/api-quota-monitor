@@ -1,0 +1,9 @@
+{
+  "balance": 8787.58848766, "remaining": 8787.58848766, "unit": "USD", "isValid": true,
+  "mode": "unrestricted", "planName": "钱包余额",
+  "usage": {
+    "today": { "requests": 4, "input_tokens": 73450, "output_tokens": 1664, "cache_read_tokens": 57984, "total_tokens": 133098, "actual_cost": 0.1442528 },
+    "total": { "requests": 98, "total_tokens": 1982314, "actual_cost": 12.41151234 }
+  },
+  "model_stats": [ { "model": "test-model-a", "requests": 3, "total_tokens": 115815, "actual_cost": 0.1414044 }, { "model": "test-model-b", "requests": 1, "total_tokens": 17283, "actual_cost": 0.0028484 } ]
+}
